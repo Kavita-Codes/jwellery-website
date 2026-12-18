@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zarvika | Fine Gold, Silver &amp; Diamond Jewellery</title>
+<meta name="description" content="Zarvika is a premium jewellery store for gold, silver and diamond rings, necklaces, earrings and bracelets.">
+<link rel="icon" href="assests/logo.avif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="topbar">
+  <p>Flat 20% off on your first order &nbsp;|&nbsp; Free shipping above &#8377;2,999</p>
+</div>
+
+<header class="header">
+  <div class="container header-inner">
+
+    <a href="#home" class="logo">
+      <img src="assests/logo.avif" alt="Zarvika">
+      <span>Zarvika</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+        </svg>
+      </button>
+      <button class="icon-btn" id="themeToggle" aria-label="Theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8z"></path>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.2"></circle>
+          <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+        </svg>
+      </button>
+      <button class="icon-btn cart-btn" id="cartToggle" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 7h12l1.5 12H4.5z"></path>
+          <path d="M9 7a3 3 0 0 1 6 0"></path>
+        </svg>
+        <span id="cartCount">0</span>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-inner">
+      <span class="hero-tag">New Collection 2026</span>
+      <h1>Endless elegance,<br>crafted for you</h1>
+      <p>Handpicked gold, silver and diamond jewellery, handcrafted by our artisans and hallmarked for life.</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn btn-gold">Shop Now</a>
+        <a href="#categories" class="btn btn-ghost">Explore Categories</a>
+      </div>
+      <p class="hero-offer">Use code <b>ZARVIKA20</b> and save 20% today</p>
+    </div>
+  </div>
+</section>
+
+<section class="offers">
+  <div class="container offers-grid">
+    <div class="offer">
+      <h3>Flat 20% Off</h3>
+      <p>On your first order</p>
+    </div>
+    <div class="offer">
+      <h3>Free Shipping</h3>
+      <p>On orders above &#8377;2,999</p>
+    </div>
+    <div class="offer">
+      <h3>Lifetime Exchange</h3>
+      <p>On all gold jewellery</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Shop by category</span>
+      <h2>Find your signature piece</h2>
+    </div>
+    <div class="cat-row">
+      <button class="cat" data-category="Gold">
+        <img src="assests/kundan%20gold%20ring.jpg" alt="Gold jewellery">
+        <span>Gold</span>
+      </button>
+      <button class="cat" data-category="Silver">
+        <img src="assests/classic%20silver%20chain.webp" alt="Silver jewellery">
+        <span>Silver</span>
+      </button>
+      <button class="cat" data-category="Diamond">
+        <img src="assests/Solitaire%20Diamond%20Ring.webp" alt="Diamond jewellery">
+        <span>Diamond</span>
+      </button>
+      <button class="cat" data-category="Rings">
+        <img src="assests/Emerald%20Cut%20Ring.webp" alt="Rings">
+        <span>Rings</span>
+      </button>
+      <button class="cat" data-category="Necklaces">
+        <img src="assests/Temple%20Gold%20Necklace.jpg" alt="Necklaces">
+        <span>Necklaces</span>
+      </button>
+      <button class="cat" data-category="Earrings">
+        <img src="assests/Jhumka%20Earrings.jpg" alt="Earrings">
+        <span>Earrings</span>
+      </button>
+      <button class="cat" data-category="Bracelets">
+        <img src="assests/Cuff%20Bracelet.avif" alt="Bracelets">
+        <span>Bracelets</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="section products" id="products">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Our collection</span>
+      <h2>Best sellers</h2>
+    </div>
+
+    <div class="toolbar">
+      <input type="search" id="searchInput" placeholder="Search jewellery...">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="Gold">Gold</option>
+        <option value="Silver">Silver</option>
+        <option value="Diamond">Diamond</option>
+        <option value="Rings">Rings</option>
+        <option value="Necklaces">Necklaces</option>
+        <option value="Earrings">Earrings</option>
+        <option value="Bracelets">Bracelets</option>
+      </select>
+      <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="0-5000">Under &#8377;5,000</option>
+        <option value="5000-15000">&#8377;5,000 - &#8377;15,000</option>
+        <option value="15000-30000">&#8377;15,000 - &#8377;30,000</option>
+        <option value="30000-999999">Above &#8377;30,000</option>
+      </select>
+      <select id="sortFilter">
+        <option value="featured">Sort: Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+    <p class="no-result" id="noResult">No products found. Try another search.</p>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <img src="assests/aboutus.png" class="about-img" alt="Zarvika store">
+    <div class="about-text">
+      <span class="kicker">About us</span>
+      <h2>Jewellery made with love since 1998</h2>
+      <p>Zarvika started as a small family workshop in Meerut and today it is a trusted name for gold, silver and diamond jewellery across India.</p>
+      <p>Every piece is designed by our in-house karigars, hallmarked for purity and finished by hand so that it stays with you for generations.</p>
+      <div class="stats">
+        <div><strong>25+</strong><span>Years of craft</span></div>
+        <div><strong>50k+</strong><span>Happy customers</span></div>
+        <div><strong>100%</strong><span>BIS hallmarked</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <span class="kicker">Contact</span>
+      <h2>Visit our store</h2>
+      <ul class="info-list">
+        <li><strong>Address</strong>Meerut, Uttar Pradesh</li>
+        <li><strong>Phone</strong>+91 98765 43210</li>
+        <li><strong>Email</strong>Zarvika@gmail.com</li>
+        <li><strong>Store hours</strong>Monday to Saturday, 10:00 AM - 8:00 PM</li>
+      </ul>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <input type="text" id="contactName" placeholder="Your name" required>
+      <input type="email" id="contactEmail" placeholder="Email address" required>
+      <input type="text" id="contactSubject" placeholder="Subject">
+      <textarea id="contactMessage" rows="4" placeholder="Your message" required></textarea>
+      <button type="submit" class="btn btn-gold">Send Message</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="f-brand">
+      <a href="#home" class="logo">
+        <img src="assests/logo.avif" alt="Zarvika">
+        <span>Zarvika</span>
+      </a>
+      <p>Fine gold, silver and diamond jewellery, handcrafted in Meerut and delivered across India.</p>
+    </div>
+
+    <div>
+      <h4>Shop</h4>
+      <a href="#products">New Arrivals</a>
+      <a href="#products">Best Sellers</a>
+      <a href="#categories">Gold Jewellery</a>
+      <a href="#categories">Diamond Jewellery</a>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+      <a href="#products">Shipping &amp; Returns</a>
+      <a href="#contact">Store Locator</a>
+    </div>
+
+    <div>
+      <h4>Get in touch</h4>
+      <p class="f-line">+91 98765 43210</p>
+      <p class="f-line">Zarvika@gmail.com</p>
+      <p class="f-line">Meerut, Uttar Pradesh</p>
+      <div class="brands">
+        <a href="#home">Instagram</a>
+        <a href="#home">Facebook</a>
+        <a href="#home">Pinterest</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; 2026 Zarvika. All rights reserved.</p>
+    <p>Privacy Policy &nbsp;&middot;&nbsp; Terms &amp; Conditions</p>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart" id="cart">
+  <div class="cart-head">
+    <h3>Your Cart</h3>
+    <button class="close-btn" id="cartClose" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-foot">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">&#8377;0</strong>
+    </div>
+    <button class="btn btn-gold" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+
+<div class="modal" id="productModal">
+  <div class="modal-box">
+    <button class="close-btn" id="modalClose" aria-label="Close">&times;</button>
+    <div class="modal-grid">
+      <img src="assests/hero.webp" id="modalImg" alt="Product">
+      <div class="modal-info">
+        <span class="kicker" id="modalCat"></span>
+        <h2 id="modalName"></h2>
+        <div class="modal-price">
+          <strong id="modalPrice"></strong>
+          <s id="modalOld"></s>
+          <span class="badge" id="modalOff"></span>
+        </div>
+        <p id="modalDesc"></p>
+        <div class="modal-btns">
+          <button class="btn btn-dark" id="modalAdd">Add to Cart</button>
+          <button class="btn btn-gold" id="modalBuy">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-area" id="toastArea"></div>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cat-row {
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 26px;
+  }
+
+  .toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 34px;
+  }
+}
+
+@media (max-width: 860px) {
+  .menu-btn {
+    display: grid;
+  }
+
+  .nav {
+    position: absolute;
+    top: 74px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    padding: 6px 24px;
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav.show {
+    display: flex;
+  }
+
+  .nav a {
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav a:last-child {
+    border-bottom: none;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-head h2,
+  .contact-info h2 {
+    font-size: 30px;
+  }
+
+  .offers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .offer {
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .offer:last-child {
+    border-bottom: none;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .about-text h2 {
+    font-size: 28px;
+  }
+
+  .stats {
+    gap: 24px;
+  }
+
+  .modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-grid img {
+    min-height: 240px;
+    max-height: 280px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero {
+    min-height: 480px;
+    padding: 80px 0;
+  }
+
+  .cat-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .cat span {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+  }
+
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .product-grid {
+    gap: 14px;
+  }
+
+  .card-body {
+    padding: 14px;
+  }
+
+  .card-name {
+    font-size: 16px;
+  }
+
+  .card-price strong {
+    font-size: 17px;
+  }
+
+  .modal-info {
+    padding: 24px;
+  }
+
+  .modal-info h2 {
+    font-size: 24px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
